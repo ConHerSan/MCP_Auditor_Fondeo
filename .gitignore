@@ -1,0 +1,29 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Caché de Python y pruebas
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Configuración local con rutas privadas del PC
+.agents/
+
+# Historiales personales de trading (no subir datos reales)
+datos_personales/
+*.csv
+!datos_ejemplo/historial_demo_ftmo_150_ops.csv
+!datos_ejemplo/ejemplo_ftmo_metrix.csv
+*.xlsx
+!datos_ejemplo/ejemplo_mt5_reporte_en.xlsx
+*.xls
+*.html
+!datos_ejemplo/ejemplo_mt5_reporte_es.html
+*.htm
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
