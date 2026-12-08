@@ -28,9 +28,9 @@ Copia y pega este bloque en tu archivo de configuración MCP (por ejemplo `claud
 {
   "mcpServers": {
     "auditor-fondeo": {
-      "command": "c:\\Conrado\\Antigravity\\MCP_Auditor_Fondeo\\.venv\\Scripts\\python.exe",
+      "command": "<RUTA_A_TU_CARPETA>\\.venv\\Scripts\\python.exe",
       "args": [
-        "c:\\Conrado\\Antigravity\\MCP_Auditor_Fondeo\\servidor_mcp.py"
+        "<RUTA_A_TU_CARPETA>\\servidor_mcp.py"
       ]
     }
   }
